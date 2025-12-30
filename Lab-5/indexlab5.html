@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №5</title>
+    <link rel="stylesheet" href="../Lab-5/css/stylelab5.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+</style>
+</head>
+<body class="bodybg">
+<header>
+    <h1>Лабораторна робота №5</h1>
+    <p>Бабаєвська Єлизавета  · ХНУРЕ · ВПВПС 22-2</p>
+  </header>
+   <main>
+<div class="container">
+    <h2>Перевірка пам’яті</h2>
+
+<label>Кількість слів: <input type="number" id="wordCount" value="5" min="1" max="50"></label>
+<label>Час показу слів (сек): <input type="number" id="displayTime" value="5" min="1" max="30"></label>
+<button class="btnback" id="startBtn">Почати</button>
+
+<div id="wordTable"></div>
+
+<div id="inputArea" style="display:none;">
+  <h3>Введіть запам’ятовані слова:</h3>
+  <textarea id="userInput" placeholder="Введіть слова через пробіл або кому"></textarea><br>
+  <button class="btnback" id="checkBtn">Перевірити</button>
+</div>
+
+<div id="result"></div>
+
+<!-- Підключення зовнішнього JS -->
+<script src="../Lab-5/js/js.js"></script>
+</div>
+</main>
+  <button class="games" id="checkBtn" onclick="location.href='../Games/games.html'">Ще ігри</button>
+<div class="centerback">
+      <button class="btnback" onclick="location.href='../index.html'">
+        <svg width="180px" height="60px" viewBox="0 0 180 60" class="border">
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="bg-line" />
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="hl-line" />
+        </svg>
+        <span>Назад</span>
+      </button>
+      
+    </div>
+  <footer>
+    <span>© 2025 ХНУРЕ · HTML + CSS + JavaScript</span>
+  </footer>
+</body>
+</html>

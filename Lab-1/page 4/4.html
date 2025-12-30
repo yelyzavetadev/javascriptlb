@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 4</title>
+    <link rel="stylesheet" href="../page 4/stylepage4.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+</style>
+</head>
+<body class="bodybg">
+<header>
+    <h1>Завдання 4: Визначати, до якого діапазону відноситься уведене користувачем число</h1>
+    <p>Бабаєвська Єлизавета  · ХНУРЕ · ВПВПС 22-2</p>
+  </header>
+   <main>
+<div class="container">
+<h2>Визначення діапазону</h2>
+<div class="margin">
+<label>
+    Введіть число:
+    <input type="number" id="numberInput" step="any">
+</label>
+</div>
+<button class="btnback" onclick="checkRange()">Перевірити</button>
+
+<p id="currentResult"></p>
+
+<h3>Кількість значень у діапазонах:</h3>
+<ul style="list-style-type: none;">
+    <li>x < -70: <span id="c1">0</span></li>
+    <li>-70 ≤ x < -15: <span id="c2">0</span></li>
+    <li>-15 ≤ x < 5: <span id="c3">0</span></li>
+    <li>5 ≤ x < 15: <span id="c4">0</span></li>
+    <li>15 ≤ x ≤ 50: <span id="c5">0</span></li>
+    <li>x > 50: <span id="c6">0</span></li>
+</ul>
+
+
+<!-- Підключення зовнішнього JS -->
+<script src="../page 4/page4.js"></script>
+</div>
+</main>
+<div class="centerback">
+      <button class="btnback" onclick="location.href='../indexlab1.html'">
+        <svg width="180px" height="60px" viewBox="0 0 180 60" class="border">
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="bg-line" />
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="hl-line" />
+        </svg>
+        <span>Назад</span>
+      </button>
+    </div>
+  <footer>
+    <span>© 2025 ХНУРЕ · HTML + CSS + JavaScript</span>
+  </footer>
+</body>
+</html>

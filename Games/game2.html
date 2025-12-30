@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ігри Jаvа-sсrіpt</title>
+    <link rel="stylesheet" href="../Games/stylegames2.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Pacifico&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Pacifico&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+</style>
+</head>
+<body class="bodybg">
+<header>
+    <h1>Ігри Jаvа-sсrіpt</h1>
+    <p>Бабаєвська Єлизавета  · ХНУРЕ · ВПВПС 22-2</p>
+  </header>
+   <main>
+<h2>Пенальті</h2>
+
+<div id="field">
+  <img id="goal" src="img/vorota.png" alt="goal">
+  <img id="keeper" src="img/start.png" alt="keeper">
+  <img id="ball" src="img/ball.png" alt="ball">
+
+  <!-- зоны удара -->
+  <div class="zone left top" data-shot="top_left"></div>
+  <div class="zone left bottom" data-shot="bottom_left"></div>
+
+  <div class="zone center" data-shot="center"></div>
+
+  <div class="zone right top" data-shot="top_right"></div>
+  <div class="zone right bottom" data-shot="bottom_right"></div>
+</div>
+
+<script src="../Games/js/game2.js"></script>
+</main>
+<div class="centerback">
+      <button class="btnback" onclick="location.href='../Games/games.html'">
+        <svg width="180px" height="60px" viewBox="0 0 180 60" class="border">
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="bg-line" />
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="hl-line" />
+        </svg>
+        <span>Назад</span>
+      </button>
+    </div>
+  <footer>
+    <span>© 2025 ХНУРЕ · HTML + CSS + JavaScript</span>
+  </footer>
+</body>
+</html>

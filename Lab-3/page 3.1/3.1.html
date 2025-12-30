@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 1</title>
+    <link rel="stylesheet" href="../page 3.1/stylepage3.1.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+</style>
+</head>
+<body class="bodybg">
+<header>
+    <h1>Завдання 1: Додавання мови до посилань</h1>
+    <p>Бабаєвська Єлизавета  · ХНУРЕ · ВПВПС 22-2</p>
+  </header>
+   <main>
+<div class="container">
+    <h2>Посилання з hreflang</h2>
+
+ <p>
+        <a href="#" hreflang="de-AT">Посилання німецькою</a><br>
+        <a href="#" hreflang="uk">Посилання українською</a><br>
+        <a href="#" hreflang="en-GB">Посилання англійською</a><br>
+        <a href="#">Посилання без мови</a>
+    </p>
+
+    <button class="btnback" onclick="addLanguageSuperscript()">Додати мову</button>
+    <button class="btnback" onclick="removeLanguageSuperscript()">Прибрати мову</button>
+
+<!-- Підключення зовнішнього JS -->
+<script src="../page 3.1/page3.1.js"></script>
+</div>
+</main>
+<div class="centerback">
+      <button class="btnback" onclick="location.href='../indexlab3.html'">
+        <svg width="180px" height="60px" viewBox="0 0 180 60" class="border">
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="bg-line" />
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="hl-line" />
+        </svg>
+        <span>Назад</span>
+      </button>
+    </div>
+  <footer>
+    <span>© 2025 ХНУРЕ · HTML + CSS + JavaScript</span>
+  </footer>
+</body>
+</html>
